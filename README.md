@@ -8,6 +8,10 @@ An autonomous AI agent that uses a "Plan and Execute" strategy to identify and r
 
 This project demonstrates a senior-level approach to AI engineering by moving beyond simple model calls to building a complete, autonomous system. The agent can reason, create a multi-step plan, and use custom-built tools to interact with external APIs to solve a real-world problem for development teams: reducing the time spent on issue triage.
 
+
+### Demo
+![Demo GIF showing the comparison](demo.gif)
+
 ### How it Works
 
 The agent is built from scratch without relying on mainstream agentic frameworks, showcasing a deep understanding of the core principles of agentic workflows.
